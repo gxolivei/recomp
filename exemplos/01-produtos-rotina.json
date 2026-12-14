@@ -1,0 +1,12 @@
+[
+  {"tipo": "produto", "ref": "whey", "dados": {"nome": "Whey protein (exemplo)", "porcao_desc": "30 g", "kcal": 120, "prot_g": 24, "carb_g": 3, "gord_g": 1.5, "papel": "proteina", "porcoes_embalagem": 30, "unidade": "dose", "fonte": "rotulo", "confianca": "alta", "nota": "exemplo fictício: troque pelo rótulo do seu"}},
+  {"tipo": "produto", "ref": "banana", "dados": {"nome": "Banana prata", "porcao_desc": "1 unidade média (90 g)", "kcal": 89, "prot_g": 1.2, "carb_g": 23, "gord_g": 0.3, "papel": "carboidrato", "max_dia": 3, "unidade": "unidade", "fonte": "estimativa", "confianca": "media", "nota": "base TACO"}},
+  {"tipo": "produto", "ref": "creatina", "dados": {"nome": "Creatina monoidratada", "porcao_desc": "5 g", "kcal": 0, "prot_g": 0, "carb_g": 0, "gord_g": 0, "porcoes_embalagem": 60, "unidade": "dose", "fonte": "rotulo", "confianca": "alta"}},
+  {"tipo": "produto", "ref": "ovo", "dados": {"nome": "Ovo", "porcao_desc": "1 unidade (50 g)", "kcal": 72, "prot_g": 6.3, "carb_g": 0.4, "gord_g": 4.8, "papel": "proteina", "unidade": "unidade", "fonte": "estimativa", "confianca": "media", "nota": "base TACO"}},
+  {"tipo": "produto", "ref": "iogurte", "dados": {"nome": "Iogurte natural proteico (exemplo)", "porcao_desc": "1 pote 160 g", "kcal": 110, "prot_g": 15, "carb_g": 8, "gord_g": 2, "papel": "lanche", "max_dia": 2, "unidade": "pote", "fonte": "rotulo", "confianca": "alta"}},
+  {"tipo": "produto", "ref": "frango", "dados": {"nome": "Refeição pronta: frango, arroz e legumes (exemplo)", "porcao_desc": "1 marmita 350 g", "kcal": 480, "prot_g": 40, "carb_g": 50, "gord_g": 12, "papel": "refeicao", "unidade": "marmita", "fonte": "rotulo", "confianca": "media"}},
+  {"tipo": "produto", "ref": "azeite", "dados": {"nome": "Azeite de oliva", "porcao_desc": "1 colher de sopa (13 ml)", "kcal": 108, "prot_g": 0, "carb_g": 0, "gord_g": 12, "papel": "gordura", "max_dia": 3, "unidade": "colher", "fonte": "estimativa", "confianca": "media", "nota": "base TACO"}},
+  {"tipo": "rotina", "dados": {"nome": "Shake da manhã: whey", "produto_id": "@whey", "porcoes": 1, "refeicao": "cafe", "hora": "06:30", "dias": "diario"}},
+  {"tipo": "rotina", "dados": {"nome": "Shake da manhã: banana", "produto_id": "@banana", "porcoes": 2, "refeicao": "cafe", "hora": "06:30", "dias": "diario"}},
+  {"tipo": "rotina", "dados": {"nome": "Creatina", "produto_id": "@creatina", "porcoes": 1, "refeicao": "cafe", "hora": "06:30", "dias": "diario"}}
+]

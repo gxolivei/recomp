@@ -1,0 +1,3 @@
+[
+  {"tipo": "protocolo", "dados": {"nome": "Vitamina D3", "dose": "7000 UI", "frequencia": "semanal", "intervalo_dias": 7, "inicio": "2026-01-05", "fonte": "prescricao", "confianca": "alta", "nota": "exemplo fictício: registre o que o seu médico prescreveu"}}
+]

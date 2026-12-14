@@ -1,0 +1,3 @@
+[
+  {"tipo": "meta", "dados": {"vigente_desde": "2026-01-01", "kcal_min": 2200, "kcal_max": 2500, "prot_min": 150, "prot_max": 190, "gord_min": 55, "sono_h": 7.5, "motivo": "exemplo: ~2 g/kg de proteína para 80 kg; ajuste com o seu nutricionista"}}
+]

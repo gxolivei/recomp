@@ -1,0 +1,12 @@
+[Unit]
+Description=Recomposição (dashboard 8765 + app da academia 8766)
+
+[Service]
+ExecStart=/usr/bin/python3 -m recomp serve
+# setup.sh troca pela pasta do repositório
+WorkingDirectory=%h/recomp
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

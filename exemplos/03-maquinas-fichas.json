@@ -1,0 +1,25 @@
+[
+  {"tipo": "exercicio", "dados": {"nome": "Supino reto (máquina)", "grupo": "Peito", "passo_kg": 5}},
+  {"tipo": "exercicio", "dados": {"nome": "Crucifixo (peck deck)", "grupo": "Peito", "passo_kg": 5}},
+  {"tipo": "exercicio", "dados": {"nome": "Tríceps na polia", "grupo": "Tríceps", "passo_kg": 2.5}},
+  {"tipo": "exercicio", "dados": {"nome": "Puxada frontal", "grupo": "Costas", "passo_kg": 5}},
+  {"tipo": "exercicio", "dados": {"nome": "Remada baixa", "grupo": "Costas", "passo_kg": 5}},
+  {"tipo": "exercicio", "dados": {"nome": "Rosca direta (halteres)", "grupo": "Bíceps", "passo_kg": 2}},
+  {"tipo": "exercicio", "dados": {"nome": "Leg press 45°", "grupo": "Quadríceps", "passo_kg": 10}},
+  {"tipo": "exercicio", "dados": {"nome": "Cadeira extensora", "grupo": "Quadríceps", "passo_kg": 5}},
+  {"tipo": "exercicio", "dados": {"nome": "Mesa flexora", "grupo": "Posterior de coxa", "passo_kg": 5}},
+  {"tipo": "exercicio", "dados": {"nome": "Panturrilha sentada", "grupo": "Panturrilha", "passo_kg": 5}},
+  {"tipo": "ficha", "dados": {"treino": "A · Peito e tríceps", "exercicios": [
+    {"exercicio": "Supino reto (máquina)", "series": 4, "carga_kg": 40},
+    {"exercicio": "Crucifixo (peck deck)", "series": 3, "carga_kg": 30},
+    {"exercicio": "Tríceps na polia", "series": 3, "carga_kg": 20}]}},
+  {"tipo": "ficha", "dados": {"treino": "B · Costas e bíceps", "exercicios": [
+    {"exercicio": "Puxada frontal", "series": 4, "carga_kg": 45},
+    {"exercicio": "Remada baixa", "series": 3, "carga_kg": 40},
+    {"exercicio": "Rosca direta (halteres)", "series": 3, "carga_kg": 10}]}},
+  {"tipo": "ficha", "dados": {"treino": "C · Pernas", "exercicios": [
+    {"exercicio": "Leg press 45°", "series": 4, "carga_kg": 120},
+    {"exercicio": "Cadeira extensora", "series": 3, "carga_kg": 40},
+    {"exercicio": "Mesa flexora", "series": 3, "carga_kg": 35},
+    {"exercicio": "Panturrilha sentada", "series": 4, "carga_kg": 50}]}}
+]

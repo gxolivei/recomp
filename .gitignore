@@ -1,0 +1,7 @@
+data/
+__pycache__/
+.superpowers/
+*.pyc
+CLAUDE.local.md
+docs/superpowers/
+docs/prototipo/
